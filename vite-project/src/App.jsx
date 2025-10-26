@@ -8,7 +8,9 @@ function App() {
   const [player,setPlayer] = useState (false);
   const [leftPlayer, setLeftPlayer] = useState (0) ;
   const [righplayer, setRightPlayer] = useState (0);
+  console.log("Testing branch");
 
+  
   useEffect( ()=> {
    if(leftPlayer >=100){
    alert("Player 1 Winner!");
